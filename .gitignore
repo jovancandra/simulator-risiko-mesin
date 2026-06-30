@@ -1,0 +1,19 @@
+# 1. Mengabaikan Dataset Mentah (Sesuai Etika Data)
+*.csv
+*.xlsx
+*.txt
+!requirements.txt
+
+# 2. Mengabaikan File Cache Python (Agar repositori tidak kotor)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 3. Mengabaikan Virtual Environment Lokal
+venv/
+env/
+.venv/
+
+# 4. Mengabaikan Kredensial dan File Rahasia (Sesuai Etika Keamanan)
+.env
+.streamlit/secrets.toml
